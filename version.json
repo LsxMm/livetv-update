@@ -1,14 +1,14 @@
 {
-  "versionCode": 20,
-  "versionName": "2.3.4",
-  "sha256": "12e3fa825e153fbe1f3eab2ba0a728d9c792b55493fe2cfb61b8961451f5b9da",
-  "size": 6042535,
-  "notes": "2.3.4：画质改为全自动（先选原画/最高，卡顿自动降档，稳定后自动升档，失败线路冷却）；音效自动使用最佳（AGC 响度归一+限幅）；音轨无声重试更快，优先 AAC 线路",
+  "versionCode": 21,
+  "versionName": "2.3.5",
+  "sha256": "79a133d678e8bfd63e598a41056255bfc6ea20556721fc20225da4445339ce0f",
+  "size": 6042967,
+  "notes": "2.3.5：修复音轨无声重试死循环导致的持续缓冲（CCTV-2 等）；自动画质不再升回已知无声/刚失败的线路（无声线路冷却 1 小时，卡顿线路 5 分钟）",
   "apkUrls": [
-    "https://gh-proxy.com/raw.githubusercontent.com/LsxMm/livetv-update/main/livetv-2.3.4-tv.apk",
-    "https://raw.githubusercontent.com/LsxMm/livetv-update/main/livetv-2.3.4-tv.apk",
-    "https://cdn.jsdelivr.net/gh/LsxMm/livetv-update@main/livetv-2.3.4-tv.apk",
-    "https://fastly.jsdelivr.net/gh/LsxMm/livetv-update@main/livetv-2.3.4-tv.apk",
-    "https://gh-proxy.com/https://github.com/LsxMm/livetv-update/releases/download/v2.3.4/livetv-2.3.4-tv.apk"
+    "https://gh-proxy.com/raw.githubusercontent.com/LsxMm/livetv-update/main/livetv-2.3.5-tv.apk",
+    "https://raw.githubusercontent.com/LsxMm/livetv-update/main/livetv-2.3.5-tv.apk",
+    "https://cdn.jsdelivr.net/gh/LsxMm/livetv-update@main/livetv-2.3.5-tv.apk",
+    "https://fastly.jsdelivr.net/gh/LsxMm/livetv-update@main/livetv-2.3.5-tv.apk",
+    "https://gh-proxy.com/https://github.com/LsxMm/livetv-update/releases/download/v2.3.5/livetv-2.3.5-tv.apk"
   ]
 }
