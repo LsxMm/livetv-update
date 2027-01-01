@@ -1,14 +1,14 @@
 {
-  "versionCode": 23,
-  "versionName": "2.3.7",
-  "sha256": "43e79d3c39b1369df51a389bedc3154a122862a2e2f2ee331bd017185ccb1581",
-  "size": 6037951,
-  "notes": "2.3.7：取消启动测速和全局档位，默认直接用设备能解的最高画质；不再自动升降画质，只在2分钟内真实卡顿≥3次时降一档兜底。",
+  "versionCode": 24,
+  "versionName": "2.3.8",
+  "sha256": "a69a923ebde128587791e0bdc7441917759cb6ae976441a3702409164b8e22d0",
+  "size": 6042655,
+  "notes": "2.3.8：记住每个频道的好线（播放稳定 12 秒后保存），下次直接使用；坏线换线不再只看画质档位；全坏时每 5 秒慢重试，超过 60 秒自动刷新节目单；修复重启后被过滤频道跳台的问题",
   "apkUrls": [
-    "https://gh-proxy.com/raw.githubusercontent.com/LsxMm/livetv-update/main/livetv-2.3.7-tv.apk",
-    "https://raw.githubusercontent.com/LsxMm/livetv-update/main/livetv-2.3.7-tv.apk",
-    "https://cdn.jsdelivr.net/gh/LsxMm/livetv-update@main/livetv-2.3.7-tv.apk",
-    "https://fastly.jsdelivr.net/gh/LsxMm/livetv-update@main/livetv-2.3.7-tv.apk",
-    "https://gh-proxy.com/https://github.com/LsxMm/livetv-update/releases/download/v2.3.7/livetv-2.3.7-tv.apk"
+    "https://gh-proxy.com/raw.githubusercontent.com/LsxMm/livetv-update/main/livetv-2.3.8-tv.apk",
+    "https://raw.githubusercontent.com/LsxMm/livetv-update/main/livetv-2.3.8-tv.apk",
+    "https://cdn.jsdelivr.net/gh/LsxMm/livetv-update@main/livetv-2.3.8-tv.apk",
+    "https://fastly.jsdelivr.net/gh/LsxMm/livetv-update@main/livetv-2.3.8-tv.apk",
+    "https://gh-proxy.com/https://github.com/LsxMm/livetv-update/releases/download/v2.3.8/livetv-2.3.8-tv.apk"
   ]
 }
