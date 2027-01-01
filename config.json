@@ -1,5 +1,5 @@
 {
-  "rev": 8,
+  "rev": 9,
   "sources": [
     "https://raw.githubusercontent.com/zxb7500644/tv-source/main/output/best.m3u",
     "https://cdn.jsdelivr.net/gh/zxb7500644/tv-source@main/output/best.m3u",
@@ -51,6 +51,7 @@
     "125.42.150.208",
     "221.13.235.165",
     "112.30.73.119",
-    "222.169.85.8"
+    "222.169.85.8",
+    "122.136.195.178:8085"
   ]
 }
