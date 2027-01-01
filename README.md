@@ -28,3 +28,7 @@ App 启动时读取 `config.json` 与 `version.json`，地址按以下顺序尝�
 | `notes` | 更新说明 |
 
 更新 APK 的步骤：把新 APK 放进仓库根目录并 `git push`（可同时 `gh release create` 打 tag），把 `versionCode`、`versionName`、`sha256`、`size` 改成新值，把 `apkUrls` 里文件名/版本号换成新的。
+
+## 生效时间
+
+GitHub raw 有约 5 分钟缓存，jsDelivr 分支缓存可能更久；App 启动时会同时查询全部镜像并采用 `versionCode`/`rev` 最大的那份，所以发布后一般 5 分钟内生效。
