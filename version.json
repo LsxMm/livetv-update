@@ -1,14 +1,14 @@
 {
-  "versionCode": 17,
-  "versionName": "2.3.1",
-  "sha256": "f5ff5bb456028563e62ec154eef05ec34bb34817cb2e57c09e380edecac34fc0",
-  "size": 6021311,
-  "notes": "2.3.1：隔行(1080i)线路降级避开，优先逐行源；默认规则加入 222.223.41.27（CCTV-3 花屏源）",
+  "versionCode": 18,
+  "versionName": "2.3.2",
+  "sha256": "e6bf45f0f0beeca3ee740648ed513c9616ed9683e1cba5c6150462447fef8905",
+  "size": 6021487,
+  "notes": "2.3.2：CCTV-3 改用干净的 720p 源线路（自动跳过隔行/花屏/广告线路）；修复源增加 CCTV-3 备用线路",
   "apkUrls": [
-    "https://gh-proxy.com/raw.githubusercontent.com/LsxMm/livetv-update/main/livetv-2.3.1-tv.apk",
-    "https://raw.githubusercontent.com/LsxMm/livetv-update/main/livetv-2.3.1-tv.apk",
-    "https://cdn.jsdelivr.net/gh/LsxMm/livetv-update@main/livetv-2.3.1-tv.apk",
-    "https://fastly.jsdelivr.net/gh/LsxMm/livetv-update@main/livetv-2.3.1-tv.apk",
-    "https://gh-proxy.com/https://github.com/LsxMm/livetv-update/releases/download/v2.3.1/livetv-2.3.1-tv.apk"
+    "https://gh-proxy.com/raw.githubusercontent.com/LsxMm/livetv-update/main/livetv-2.3.2-tv.apk",
+    "https://raw.githubusercontent.com/LsxMm/livetv-update/main/livetv-2.3.2-tv.apk",
+    "https://cdn.jsdelivr.net/gh/LsxMm/livetv-update@main/livetv-2.3.2-tv.apk",
+    "https://fastly.jsdelivr.net/gh/LsxMm/livetv-update@main/livetv-2.3.2-tv.apk",
+    "https://gh-proxy.com/https://github.com/LsxMm/livetv-update/releases/download/v2.3.2/livetv-2.3.2-tv.apk"
   ]
 }
