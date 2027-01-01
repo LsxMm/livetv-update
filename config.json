@@ -1,5 +1,5 @@
 {
-  "rev": 5,
+  "rev": 6,
   "sources": [
     "https://raw.githubusercontent.com/zxb7500644/tv-source/main/output/best.m3u",
     "https://cdn.jsdelivr.net/gh/zxb7500644/tv-source@main/output/best.m3u",
@@ -14,8 +14,8 @@
     "https://iptv-org.github.io/iptv/countries/cn.m3u"
   ],
   "extra_sources": [
-    "https://gh-proxy.com/raw.githubusercontent.com/LsxMm/livetv-update/main/fixes2.m3u",
-    "https://raw.githubusercontent.com/LsxMm/livetv-update/main/fixes2.m3u",
+    "https://gh-proxy.com/raw.githubusercontent.com/LsxMm/livetv-update/main/fixes3.m3u",
+    "https://raw.githubusercontent.com/LsxMm/livetv-update/main/fixes3.m3u",
     "https://raw.githubusercontent.com/unusual-cpu/iptv-live-hub/gh-pages/cctv-weishi.m3u8",
     "https://fastly.jsdelivr.net/gh/unusual-cpu/iptv-live-hub@gh-pages/cctv-weishi.m3u8",
     "https://raw.githubusercontent.com/zxb7500644/tv-source/main/output/1080p.m3u",
@@ -50,6 +50,7 @@
     "125.42.150.17",
     "125.42.150.208",
     "221.13.235.165",
-    "112.30.73.119"
+    "112.30.73.119",
+    "222.169.85.8"
   ]
 }
