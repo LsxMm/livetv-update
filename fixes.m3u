@@ -1,3 +1,7 @@
 #EXTM3U
 #EXTINF:-1,CCTV-3
 http://t.061899.xyz/tl/tl.php?id=cctv3
+#EXTINF:-1,CCTV-1
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
+#EXTINF:-1,湖南卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUNAN-HQ/G_HUNAN-HQ.m3u8
