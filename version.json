@@ -1,0 +1,14 @@
+{
+  "versionCode": 16,
+  "versionName": "2.3.0",
+  "sha256": "7c8420f93b193efce1f9a52c9fff74deae5e95568ca24592a85ef760b7c90c02",
+  "size": 6019495,
+  "notes": "热更新首版：远程源与广告规则 config.json；整包 APK 自更新（国内镜像优先、sha256 校验、系统安装器）",
+  "apkUrls": [
+    "https://gh-proxy.com/raw.githubusercontent.com/LsxMm/livetv-update/main/livetv-2.3.0-tv.apk",
+    "https://raw.githubusercontent.com/LsxMm/livetv-update/main/livetv-2.3.0-tv.apk",
+    "https://cdn.jsdelivr.net/gh/LsxMm/livetv-update@main/livetv-2.3.0-tv.apk",
+    "https://fastly.jsdelivr.net/gh/LsxMm/livetv-update@main/livetv-2.3.0-tv.apk",
+    "https://gh-proxy.com/https://github.com/LsxMm/livetv-update/releases/download/v2.3.0/livetv-2.3.0-tv.apk"
+  ]
+}

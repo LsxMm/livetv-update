@@ -1,0 +1,48 @@
+{
+  "rev": 1,
+  "sources": [
+    "https://raw.githubusercontent.com/zxb7500644/tv-source/main/output/best.m3u",
+    "https://cdn.jsdelivr.net/gh/zxb7500644/tv-source@main/output/best.m3u",
+    "https://fastly.jsdelivr.net/gh/zxb7500644/tv-source@main/output/best.m3u",
+    "https://gh-proxy.com/raw.githubusercontent.com/zxb7500644/tv-source/main/output/best.m3u",
+    "https://raw.githubusercontent.com/unusual-cpu/iptv-live-hub/gh-pages/cctv-weishi.m3u8",
+    "https://fastly.jsdelivr.net/gh/unusual-cpu/iptv-live-hub@gh-pages/cctv-weishi.m3u8",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/unusual-cpu/iptv-live-hub/gh-pages/cctv-weishi.m3u8",
+    "https://raw.githubusercontent.com/zxb7500644/tv-source/main/output/1080p.m3u",
+    "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u",
+    "https://live.zbds.top/tv/iptv4.m3u",
+    "https://iptv-org.github.io/iptv/countries/cn.m3u"
+  ],
+  "extra_sources": [
+    "https://raw.githubusercontent.com/unusual-cpu/iptv-live-hub/gh-pages/cctv-weishi.m3u8",
+    "https://fastly.jsdelivr.net/gh/unusual-cpu/iptv-live-hub@gh-pages/cctv-weishi.m3u8",
+    "https://raw.githubusercontent.com/zxb7500644/tv-source/main/output/1080p.m3u",
+    "https://cdn.jsdelivr.net/gh/zxb7500644/tv-source@main/output/1080p.m3u",
+    "https://fastly.jsdelivr.net/gh/zxb7500644/tv-source@main/output/1080p.m3u",
+    "https://gh-proxy.com/raw.githubusercontent.com/zxb7500644/tv-source/main/output/1080p.m3u",
+    "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u",
+    "https://live.zbds.top/tv/iptv4.m3u",
+    "https://iptv-org.github.io/iptv/countries/cn.m3u"
+  ],
+  "ad_patterns": [
+    "gslb",
+    "mkt.m3u8",
+    "appadhw",
+    "applive/mkt",
+    "auth=testpub",
+    "38.75.136.137",
+    "63.141.230.178",
+    "107.150.60.122",
+    "192.151.150.154",
+    "204.12.221.218",
+    "198.204.228.26",
+    "74.91.26.218",
+    "45.192.97.170",
+    "8.138.7.223",
+    "event.pull.hebtv.com",
+    "liveplay-srs.voc.com.cn",
+    "siauliairsavlt.pw",
+    "vip1.xinketongxun.fun",
+    "live.264788.xyz"
+  ]
+}
