@@ -1,14 +1,14 @@
 {
-  "versionCode": 16,
-  "versionName": "2.3.0",
-  "sha256": "f0b4b0b26805a8b95355cdc050f845b68d269428e3fb47032f9a3ea86ef9b9fc",
-  "size": 6021207,
-  "notes": "热更新首版：远程源与广告规则 config.json；整包 APK 自更新（国内镜像优先、sha256 校验、系统安装器）",
+  "versionCode": 17,
+  "versionName": "2.3.1",
+  "sha256": "f5ff5bb456028563e62ec154eef05ec34bb34817cb2e57c09e380edecac34fc0",
+  "size": 6021311,
+  "notes": "2.3.1：隔行(1080i)线路降级避开，优先逐行源；默认规则加入 222.223.41.27（CCTV-3 花屏源）",
   "apkUrls": [
-    "https://gh-proxy.com/raw.githubusercontent.com/LsxMm/livetv-update/main/livetv-2.3.0-tv.apk",
-    "https://raw.githubusercontent.com/LsxMm/livetv-update/main/livetv-2.3.0-tv.apk",
-    "https://cdn.jsdelivr.net/gh/LsxMm/livetv-update@main/livetv-2.3.0-tv.apk",
-    "https://fastly.jsdelivr.net/gh/LsxMm/livetv-update@main/livetv-2.3.0-tv.apk",
-    "https://gh-proxy.com/https://github.com/LsxMm/livetv-update/releases/download/v2.3.0/livetv-2.3.0-tv.apk"
+    "https://gh-proxy.com/raw.githubusercontent.com/LsxMm/livetv-update/main/livetv-2.3.1-tv.apk",
+    "https://raw.githubusercontent.com/LsxMm/livetv-update/main/livetv-2.3.1-tv.apk",
+    "https://cdn.jsdelivr.net/gh/LsxMm/livetv-update@main/livetv-2.3.1-tv.apk",
+    "https://fastly.jsdelivr.net/gh/LsxMm/livetv-update@main/livetv-2.3.1-tv.apk",
+    "https://gh-proxy.com/https://github.com/LsxMm/livetv-update/releases/download/v2.3.1/livetv-2.3.1-tv.apk"
   ]
 }

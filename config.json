@@ -1,5 +1,5 @@
 {
-  "rev": 1,
+  "rev": 2,
   "sources": [
     "https://raw.githubusercontent.com/zxb7500644/tv-source/main/output/best.m3u",
     "https://cdn.jsdelivr.net/gh/zxb7500644/tv-source@main/output/best.m3u",
@@ -43,6 +43,7 @@
     "liveplay-srs.voc.com.cn",
     "siauliairsavlt.pw",
     "vip1.xinketongxun.fun",
-    "live.264788.xyz"
+    "live.264788.xyz",
+    "222.223.41.27"
   ]
 }
