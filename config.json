@@ -1,5 +1,5 @@
 {
-  "rev": 2,
+  "rev": 3,
   "sources": [
     "https://raw.githubusercontent.com/zxb7500644/tv-source/main/output/best.m3u",
     "https://cdn.jsdelivr.net/gh/zxb7500644/tv-source@main/output/best.m3u",
@@ -44,6 +44,8 @@
     "siauliairsavlt.pw",
     "vip1.xinketongxun.fun",
     "live.264788.xyz",
-    "222.223.41.27"
+    "222.223.41.27",
+    "125.42.150.17",
+    "125.42.150.208"
   ]
 }
