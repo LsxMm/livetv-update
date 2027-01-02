@@ -1,14 +1,14 @@
 {
-  "versionCode": 27,
-  "versionName": "2.3.11",
-  "sha256": "a0c625ac1ca05e57d1c0385ff5955773262259be01fba2ad2e6e1faafc7eb183",
-  "size": 6059051,
-  "notes": "2.3.11：修复版本号未同步导致同版本重复弹安装的问题（构建时自动读取 versionCode）；HiFi 音效方案 A 不变",
+  "versionCode": 28,
+  "versionName": "2.3.12",
+  "sha256": "87a16f4051649652b4e6b5af8dcbe324f79d7bf8d3a0538342370daeff1453ad",
+  "size": 6098595,
+  "notes": "2.3.12：稳定性封顶 + 无网络提示（断网红条提示并暂停重试、恢复后自动重连；每 3 小时后台刷新节目单并清理失效好线；15 秒卡顿看门狗；文件日志轮转）",
   "apkUrls": [
-    "https://gh-proxy.com/raw.githubusercontent.com/LsxMm/livetv-update/main/livetv-2.3.11-tv.apk",
-    "https://raw.githubusercontent.com/LsxMm/livetv-update/main/livetv-2.3.11-tv.apk",
-    "https://cdn.jsdelivr.net/gh/LsxMm/livetv-update@main/livetv-2.3.11-tv.apk",
-    "https://fastly.jsdelivr.net/gh/LsxMm/livetv-update@main/livetv-2.3.11-tv.apk",
-    "https://gh-proxy.com/https://github.com/LsxMm/livetv-update/releases/download/v2.3.11/livetv-2.3.11-tv.apk"
+    "https://gh-proxy.com/raw.githubusercontent.com/LsxMm/livetv-update/main/livetv-2.3.12-tv.apk",
+    "https://raw.githubusercontent.com/LsxMm/livetv-update/main/livetv-2.3.12-tv.apk",
+    "https://cdn.jsdelivr.net/gh/LsxMm/livetv-update@main/livetv-2.3.12-tv.apk",
+    "https://fastly.jsdelivr.net/gh/LsxMm/livetv-update@main/livetv-2.3.12-tv.apk",
+    "https://gh-proxy.com/https://github.com/LsxMm/livetv-update/releases/download/v2.3.12/livetv-2.3.12-tv.apk"
   ]
 }
