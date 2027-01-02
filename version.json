@@ -1,14 +1,14 @@
 {
-  "versionCode": 26,
-  "versionName": "2.3.10",
-  "sha256": "6635ba8fa8f9a9272c90231321a251b45946a0d117b30ce75203bad7754661f5",
-  "size": 6059035,
-  "notes": "2.3.10：HiFi 音效改为电视/小喇叭更耐听的方案 A（固定开启、无界面）：30Hz 高通、90Hz +2dB、250Hz −1.5dB 去浑浊、3kHz +1.5dB 清晰度、9kHz +2dB 空气感，保留 AGC 与软限幅",
+  "versionCode": 27,
+  "versionName": "2.3.11",
+  "sha256": "a0c625ac1ca05e57d1c0385ff5955773262259be01fba2ad2e6e1faafc7eb183",
+  "size": 6059051,
+  "notes": "2.3.11：修复版本号未同步导致同版本重复弹安装的问题（构建时自动读取 versionCode）；HiFi 音效方案 A 不变",
   "apkUrls": [
-    "https://gh-proxy.com/raw.githubusercontent.com/LsxMm/livetv-update/main/livetv-2.3.10-tv.apk",
-    "https://raw.githubusercontent.com/LsxMm/livetv-update/main/livetv-2.3.10-tv.apk",
-    "https://cdn.jsdelivr.net/gh/LsxMm/livetv-update@main/livetv-2.3.10-tv.apk",
-    "https://fastly.jsdelivr.net/gh/LsxMm/livetv-update@main/livetv-2.3.10-tv.apk",
-    "https://gh-proxy.com/https://github.com/LsxMm/livetv-update/releases/download/v2.3.10/livetv-2.3.10-tv.apk"
+    "https://gh-proxy.com/raw.githubusercontent.com/LsxMm/livetv-update/main/livetv-2.3.11-tv.apk",
+    "https://raw.githubusercontent.com/LsxMm/livetv-update/main/livetv-2.3.11-tv.apk",
+    "https://cdn.jsdelivr.net/gh/LsxMm/livetv-update@main/livetv-2.3.11-tv.apk",
+    "https://fastly.jsdelivr.net/gh/LsxMm/livetv-update@main/livetv-2.3.11-tv.apk",
+    "https://gh-proxy.com/https://github.com/LsxMm/livetv-update/releases/download/v2.3.11/livetv-2.3.11-tv.apk"
   ]
 }
